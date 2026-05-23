@@ -29,6 +29,7 @@ lets users control their computers using only their eyes and voice. real-time ey
 `python` `opencv` `mediapipe` `vosk` `pyautogui`
 
 ### [songchart - choir repertoire manager](https://github.com/teddycitrus/songchart)
+<img width="1012" height="auto" alt="ezgif com-speed" src="https://github.com/user-attachments/assets/1fcc7c20-3cb3-464b-b86d-31b087f73e32" />
 
 replaced our old pen-and-paper system. CRUD song entries with metadata such as key, sheet music, and tempo. weighted repertoire chooser that quickly assembles a setlist for each performance. made for the youth choir at st alphonsa cathedral mississauga 
 
