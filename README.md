@@ -13,7 +13,7 @@ i like making stuff ig. mostly worked on fullstack and computer vision projects.
 ## what i've shipped
 
 ### [eureka - supply chain risk intelligence](https://github.com/teddycitrus/eureka-iris)
-<img width="auto" height="450" alt="VideoProject10-ezgif com-optimize (2)" src="https://github.com/user-attachments/assets/81212f6c-e381-4d74-b9cd-c3bdeda59a7c" />
+<img width="auto" height="350" alt="VideoProject10-ezgif com-optimize (2)" src="https://github.com/user-attachments/assets/81212f6c-e381-4d74-b9cd-c3bdeda59a7c" />
 
 
 maps your supplier network onto a live 3D globe and lets you query your exposure through a plain-english voice agent
