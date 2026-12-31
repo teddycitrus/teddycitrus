@@ -12,26 +12,30 @@ i like making stuff ig. mostly worked on fullstack and computer vision projects.
 
 ## what i've shipped
 
-### [eureka - supply chain risk intelligence](https://github.com/teddycitrus/eureka-iris)
-<img width="1012" height="auto" alt="VideoProject10-ezgif com-optimize (2)" src="https://github.com/user-attachments/assets/81212f6c-e381-4d74-b9cd-c3bdeda59a7c" />
+### [keyboard warrior - boxing with your body](https://github.com/teddycitrus/shadow-box)
+<a href="https://github.com/teddycitrus/shadow-box"><img width="800" alt="A first-person boxing round against a bot" src="https://raw.githubusercontent.com/teddycitrus/shadow-box/HEAD/docs/demo.gif" /></a>
 
+a browser boxing game where a webcam turns your punches, guard and ducks into moves. 1v1 online, with spectators
 
-maps your supplier network onto a live 3D globe and lets you query your exposure through a plain-english voice agent
-
-`next.js` `typescript` `postgresql` `prisma` `twilio` `three.js` `react-globe.gl`
+`typescript` `three.js` `mediapipe` `websockets`
 
 ---
 
-### [iris - hands-free computer control](https://github.com/teddycitrus/iris-application)
+### [portfolio - a star system you can fly through](https://github.com/teddycitrus/portfolio)
+<a href="https://github.com/teddycitrus/portfolio"><img width="800" alt="Flying between the worlds of the portfolio" src="https://raw.githubusercontent.com/teddycitrus/portfolio/HEAD/docs/demo.gif" /></a>
 
-lets users control their computers using only their eyes and voice. real-time eye tracking + offline speech recognition → clicking, scrolling, typing. no physical input required.
+my [portfolio](https://www.johnmannully.com/) as a first-person 3D space, written in hand-rolled WebGL2
 
-`python` `opencv` `mediapipe` `vosk` `pyautogui`
+`typescript` `webgl2`
 
-### [songchart - choir repertoire manager](https://github.com/teddycitrus/songchart)
-<img width="1012" height="auto" alt="ezgif com-speed" src="https://github.com/user-attachments/assets/1fcc7c20-3cb3-464b-b86d-31b087f73e32" />
+---
 
-replaced our old pen-and-paper system. CRUD song entries with metadata such as key, sheet music, and tempo. weighted repertoire chooser that quickly assembles a setlist for each performance. made for the youth choir at st alphonsa cathedral mississauga 
+### [lectern - a classroom for any topic](https://github.com/teddycitrus/lectern)
+<a href="https://github.com/teddycitrus/lectern"><img width="800" alt="An AI teacher running a lesson in the classroom view" src="https://raw.githubusercontent.com/teddycitrus/lectern/HEAD/docs/demo.gif" /></a>
+
+give it a topic or your course notes and an AI teacher and classmates run the lesson, with slides, quizzes and simulations
+
+`typescript`
 
 ---
 
