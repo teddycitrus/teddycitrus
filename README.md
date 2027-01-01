@@ -13,7 +13,7 @@ i like making stuff ig. mostly worked on fullstack and computer vision projects.
 ## what i've shipped
 
 ### [keyboard warrior - boxing with your body](https://github.com/teddycitrus/shadow-box)
-<a href="https://github.com/teddycitrus/shadow-box"><img width="800" alt="A first-person boxing round against a bot" src="https://raw.githubusercontent.com/teddycitrus/shadow-box/HEAD/docs/demo.gif" /></a>
+<a href="https://github.com/teddycitrus/shadow-box"><img width="800" alt="A first-person boxing round against a bot" src="https://raw.githubusercontent.com/teddycitrus/shadow-box/HEAD/docs/demo.webp" /></a>
 
 a browser boxing game where a webcam turns your punches, guard and ducks into moves. 1v1 online, with spectators
 
