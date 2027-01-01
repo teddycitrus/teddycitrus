@@ -21,6 +21,16 @@ a browser boxing game where a webcam turns your punches, guard and ducks into mo
 
 ---
 
+### [eureka - supply chain risk intelligence](https://github.com/teddycitrus/eureka)
+<img width="1012" height="auto" alt="VideoProject10-ezgif com-optimize (2)" src="https://github.com/user-attachments/assets/81212f6c-e381-4d74-b9cd-c3bdeda59a7c" />
+
+
+maps your supplier network onto a live 3D globe and lets you query your exposure through a plain-english voice agent
+
+`next.js` `typescript` `postgresql` `prisma` `twilio` `three.js` `react-globe.gl`
+
+---
+
 ## personal favourites
 | layer | tools |
 |---|---|
