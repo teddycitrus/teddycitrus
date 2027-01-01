@@ -21,24 +21,6 @@ a browser boxing game where a webcam turns your punches, guard and ducks into mo
 
 ---
 
-### [claimwise - insurance claims in your language](https://github.com/teddycitrus/grok-hacky)
-<a href="https://github.com/teddycitrus/grok-hacky"><img width="800" alt="A sample claim statement explained in Arabic, then an appeal letter" src="https://raw.githubusercontent.com/teddycitrus/grok-hacky/HEAD/docs/demo.gif" /></a>
-
-explains canadian health insurance statements to newcomers in their own language and writes appeal letters for denied claims. built with a teammate
-
-`typescript` `next.js`
-
----
-
-### [songchart - choir repertoire manager](https://github.com/teddycitrus/songchart)
-<a href="https://github.com/teddycitrus/songchart"><img width="800" alt="Filtering songs and generating a lineup" src="https://raw.githubusercontent.com/teddycitrus/songchart/HEAD/docs/demo.gif" /></a>
-
-replaced our old pen-and-paper system. song database with chords and lyrics, plus a weighted setlist chooser. made for the youth choir at st alphonsa cathedral mississauga
-
-`typescript` `next.js` `convex`
-
----
-
 ## personal favourites
 | layer | tools |
 |---|---|
