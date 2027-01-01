@@ -22,7 +22,7 @@ a browser boxing game where a webcam turns your punches, guard and ducks into mo
 ---
 
 ### [eureka - supply chain risk intelligence](https://github.com/teddycitrus/eureka)
-<img width="1012" height="auto" alt="VideoProject10-ezgif com-optimize (2)" src="https://github.com/user-attachments/assets/81212f6c-e381-4d74-b9cd-c3bdeda59a7c" />
+<img width="800" alt="Supplier risks on a 3D globe, with the call tree and voice operations" src="https://raw.githubusercontent.com/teddycitrus/eureka/HEAD/docs/demo.webp" />
 
 
 maps your supplier network onto a live 3D globe and lets you query your exposure through a plain-english voice agent
