@@ -21,21 +21,21 @@ a browser boxing game where a webcam turns your punches, guard and ducks into mo
 
 ---
 
-### [portfolio - a star system you can fly through](https://github.com/teddycitrus/portfolio)
-<a href="https://github.com/teddycitrus/portfolio"><img width="800" alt="Flying between the worlds of the portfolio" src="https://raw.githubusercontent.com/teddycitrus/portfolio/HEAD/docs/demo.gif" /></a>
+### [claimwise - insurance claims in your language](https://github.com/teddycitrus/grok-hacky)
+<a href="https://github.com/teddycitrus/grok-hacky"><img width="800" alt="A sample claim statement explained in Arabic, then an appeal letter" src="https://raw.githubusercontent.com/teddycitrus/grok-hacky/HEAD/docs/demo.gif" /></a>
 
-my [portfolio](https://www.johnmannully.com/) as a first-person 3D space, written in hand-rolled WebGL2
+explains canadian health insurance statements to newcomers in their own language and writes appeal letters for denied claims. built with a teammate
 
-`typescript` `webgl2`
+`typescript` `next.js`
 
 ---
 
-### [lectern - a classroom for any topic](https://github.com/teddycitrus/lectern)
-<a href="https://github.com/teddycitrus/lectern"><img width="800" alt="An AI teacher running a lesson in the classroom view" src="https://raw.githubusercontent.com/teddycitrus/lectern/HEAD/docs/demo.gif" /></a>
+### [songchart - choir repertoire manager](https://github.com/teddycitrus/songchart)
+<a href="https://github.com/teddycitrus/songchart"><img width="800" alt="Filtering songs and generating a lineup" src="https://raw.githubusercontent.com/teddycitrus/songchart/HEAD/docs/demo.gif" /></a>
 
-give it a topic or your course notes and an AI teacher and classmates run the lesson, with slides, quizzes and simulations
+replaced our old pen-and-paper system. song database with chords and lyrics, plus a weighted setlist chooser. made for the youth choir at st alphonsa cathedral mississauga
 
-`typescript`
+`typescript` `next.js` `convex`
 
 ---
 
